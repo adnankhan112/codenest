@@ -12,7 +12,7 @@ const tutorials = [
   {name: 'CSS', text: 'Design and layout', to: '/docs/css/modern-css'},
   {name: 'JavaScript', text: 'Interactivity', to: '/docs/javascript/intro'},
   {name: 'Python', text: 'Beginner friendly', to: '/docs/python/intro'},
-    {name: 'C', text: 'Fast and powerful', to: '/docs/c/intro'},
+  {name: 'C', text: 'Fast and powerful', to: '/docs/c/intro'},
   {name: 'C++', text: 'Object oriented', to: '/docs/cpp/modern-cpp'},
   {name: 'Java and Go', text: 'Modern apps', to: null},
 ];
@@ -51,10 +51,12 @@ export default function Home() {
             Free programming tutorials with exercises and quizzes.
           </p>
           <div className={styles.buttons}>
-            <Link className={clsx(styles.btn, styles.primary)} to="/docs/html/intro">
+            <Link className={clsx(styles.btn, styles.primary)} to="/tutorials">
               Start Learning Free
             </Link>
-            <div className={styles.btn}>Learn Programming Languages</div>
+            <Link className={styles.btn} to="/tutorials">
+              Learn Programming Languages
+            </Link>
           </div>
 
           <div className={styles.grid}>

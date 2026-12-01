@@ -61,3 +61,22 @@
   font-size: 0.9rem;
   font-weight: 500;
 }
+/* Footer: same colour family as the hero */
+.footer--dark {
+  --ifm-footer-background-color: #021f1f;
+  --ifm-footer-color: #cfeeea;
+  --ifm-footer-link-color: #cfeeea;
+  --ifm-footer-title-color: #3dd6cc;
+  border-top: 2px solid #0e5753;
+}
+
+.footer--dark .footer__link-item:hover {
+  color: #3dd6cc;
+}
+
+/* Navbar: same colour as the hero in dark mode */
+[data-theme='dark'] .navbar {
+  background-color: #021f1f;
+  border-bottom: 1px solid #0e5753;
+  box-shadow: none;
+}

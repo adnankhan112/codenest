@@ -45,8 +45,9 @@ const config = {
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
       image: 'img/docusaurus-social-card.jpg',
-      colorMode: {
-        respectPrefersColorScheme: true,
+            colorMode: {
+        defaultMode: 'dark',
+        respectPrefersColorScheme: false,
       },
       navbar: {
         title: 'CodeNest',
@@ -55,12 +56,7 @@ const config = {
           src: 'img/logo.png',
         },
         items: [
-          {
-            type: 'docSidebar',
-            sidebarId: 'tutorialSidebar',
-            position: 'left',
-            label: 'Tutorials',
-          },
+          {to: '/tutorials', label: 'Tutorials', position: 'left'},
           {to: '/login', label: 'Login', position: 'right'},
           {
             href: 'https://github.com/adnankhan112/codenest',
