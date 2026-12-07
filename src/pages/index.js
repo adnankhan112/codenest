@@ -14,7 +14,8 @@ const tutorials = [
   {name: 'Python', text: 'Beginner friendly', to: '/docs/python/intro'},
   {name: 'C', text: 'Fast and powerful', to: '/docs/c/intro'},
   {name: 'C++', text: 'Object oriented', to: '/docs/cpp/modern-cpp'},
-  {name: 'Java and Go', text: 'Modern apps', to: null},
+    {name: 'Go', text: 'Modern apps', to: '/docs/go/modern-go'},
+  {name: 'Bootstrap', text: 'Responsive websites', to: '/docs/bootstrap/intro'},
 ];
 
 function TutorialCard({name, text, to}) {
